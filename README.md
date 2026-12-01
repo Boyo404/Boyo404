@@ -1,14 +1,14 @@
 # Enrico Casas
 
-I'm a business engineer (Universidad Iberoamericana Puebla) based in Mexico City. I implement software by directing AI coding agents, mostly Claude Code, and I design the checks their work has to pass before I call it done. I also use them for web development and deployment, and I verify production deployments on the server.
+I'm a business engineer (Universidad Iberoamericana Puebla) based in Mexico City. I implement software with AI coding agents, mostly Claude Code: I write the code with them and design the checks it has to pass before I call it done. I also use them for web development and deployment, and I verify production deployments on the server.
 
-I designed the setup I work with: 35 specialized agents, five of them coordinators that chain the specialists together, with quality checks between steps. A 33-case evaluation suite, which I designed and had agents build, checks whether each task reaches the right agent. In the full October 2026 run, 31 of 33 cases passed (93 of 99 attempts). I also use event hooks, and a nightly research job runs unattended in Windows Task Scheduler and writes sourced reports to a knowledge base.
+I designed the setup I work with: 35 specialized agents, five of them coordinators that chain the specialists together, with quality checks between steps. A 33-case evaluation suite, which I designed and built with Claude Code, checks whether each task reaches the right agent. In the full October 2026 run, 31 of 33 cases passed (93 of 99 attempts). I also use event hooks, and a nightly research job runs unattended in Windows Task Scheduler and writes sourced reports to a knowledge base.
 
 Since 2023 I've managed digital asset portfolios for private clients. That means rebalancing and managing risk. I also report to the clients and run on-chain operations across nine networks.
 
 ## Projects
 
-AI coding agents (Claude Code) wrote the code for all three. I chose the problems and directed the work, and the agents also ran the tests and the measurements. Each README says how it was built and what was and wasn't verified.
+I chose the problems and wrote the code for all three with Claude Code, which also helped me run the tests and measurements. My review agents check each change first, then I review it myself before it ships. Each README says how it was built and what was and wasn't verified.
 
 - [evidence-gate](https://github.com/Boyo404/evidence-gate) is a Claude Code hook that sends an agent back when it claims "tests pass" or "fixed" without having run anything that shows it.
 - [agent-routing-evals](https://github.com/Boyo404/agent-routing-evals) measures which subagent or skill Claude Code picks for a request, with real runs and no LLM judge. It's a public version of the runner behind my private suite.
