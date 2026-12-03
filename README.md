@@ -20,12 +20,14 @@ Python, SQL, REST APIs and API integrations, Git, Claude Code and evals.
 
 ## Languages
 
-Spanish (native) and English.
+Spanish (native) and English (full professional proficiency).
 
 ## Outside work
 
-I'm into good olive oil and fermented foods.
+I'm into good olive oil and fermented foods. I also love hiking and riding my bike.
 
 ## Contact
 
 enricocwork@gmail.com
+
+Website: https://boyo404.github.io
