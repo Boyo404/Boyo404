@@ -2,7 +2,7 @@
 
 I'm a business engineer (Universidad Iberoamericana Puebla) based in Mexico City. I implement software with AI coding agents, mostly Claude Code: I write the code with them and design the checks it has to pass before I call it done. I also use them for web development and deployment, and I verify production deployments on the server.
 
-I designed the setup I work with: 35 specialized agents, five of them coordinators that chain the specialists together, with quality checks between steps. A 33-case evaluation suite, which I designed and built with Claude Code, checks whether each task reaches the right agent. In the full October 2026 run, 31 of 33 cases passed (93 of 99 attempts). I also use event hooks, and a nightly research job runs unattended in Windows Task Scheduler and writes sourced reports to a knowledge base.
+I designed the setup I work with: 38 specialized agents, five of them coordinators that chain the specialists together, with quality checks between steps. A 33-case evaluation suite, which I designed and built with Claude Code, checks whether each task reaches the right agent. In its full run on 26 October 2026, when the setup had 32 agents, 31 of 33 cases passed (93 of 99 attempts). I also use event hooks, and a nightly research job runs unattended in Windows Task Scheduler and writes sourced reports to a knowledge base.
 
 Since 2023 I've managed digital asset portfolios for private clients. That means rebalancing and managing risk. I also report to the clients and run on-chain operations across nine networks.
 
