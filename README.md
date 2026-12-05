@@ -14,6 +14,10 @@ I chose the problems and wrote the code for all three with Claude Code, which al
 - [agent-routing-evals](https://github.com/Boyo404/agent-routing-evals) measures which subagent or skill Claude Code picks for a request, with real runs and no LLM judge. It's a public version of the runner behind my private suite.
 - [job-radar](https://github.com/Boyo404/job-radar) is a Python command-line tool that pulls postings from several recruiting platforms' public feeds into one data model and scores them. It was checked against real job boards.
 
+## Open source
+
+- [python-satcfdi](https://github.com/SAT-CFDI/python-satcfdi) is a Python library for Mexico's CFDI electronic invoices and the SAT tax authority's web services. My [pull request #104](https://github.com/SAT-CFDI/python-satcfdi/pull/104) moved weasyprint, which only the PDF code uses, into an optional `[pdf]` extra, with a test that the SAT client, CFDI, render, command-line and accounting modules import without it. I opened [issue #103](https://github.com/SAT-CFDI/python-satcfdi/issues/103) first and asked before sending the change. The maintainer merged it on 2 December 2026. Both say they were written with Claude Code.
+
 ## Stack
 
 Python, SQL, REST APIs and API integrations, Git, Claude Code and evals.
